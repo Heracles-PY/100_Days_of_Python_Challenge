@@ -7,11 +7,11 @@ def miles_to_km():
 
 window = Tk()
 window.title("Convert Miles to Kilometers")
-window.geometry("500x200")
+window.geometry("350x150")
 window.config(padx=10, pady=10)
 
 # Label
-my_label = Label(window, text="Enter Mile Amount Below ", font=("Arial", 15, "bold"))
+my_label = Label(window, text="Enter Mile Amount Below ")
 my_label.grid(row=0, column=2)
 
 miles_input = Entry(width = 7)
